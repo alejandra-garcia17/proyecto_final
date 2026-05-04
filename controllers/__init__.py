@@ -1,0 +1,4 @@
+from controllers.empleado_controller import EmpleadoController
+from controllers.tipo_permiso_controller import TipoPermisoController
+from controllers.permiso_controller import PermisoController
+from controllers.estadistica_controller import EstadisticaController
